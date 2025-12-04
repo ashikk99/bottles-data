@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Aquafina",
+    "capacityMl": 500,
+    "type": "Mineral",
+    "price": 20,
+    "image": "https://example.com/images/aquafina500.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Kinley",
+    "capacityMl": 1000,
+    "type": "Purified",
+    "price": 40,
+    "image": "https://example.com/images/kinley1l.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Fresh",
+    "capacityMl": 250,
+    "type": "Mineral",
+    "price": 12,
+    "image": "https://example.com/images/fresh250.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Spa",
+    "capacityMl": 500,
+    "type": "Spring Water",
+    "price": 30,
+    "image": "https://example.com/images/spa500.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Mama",
+    "capacityMl": 1500,
+    "type": "Mineral",
+    "price": 50,
+    "image": "https://example.com/images/mama1500.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Muskan",
+    "capacityMl": 1000,
+    "type": "Mineral",
+    "price": 35,
+    "image": "https://example.com/images/muskan1l.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Fiji",
+    "capacityMl": 500,
+    "type": "Premium Artesian",
+    "price": 120,
+    "image": "https://example.com/images/fiji500.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Evian",
+    "capacityMl": 750,
+    "type": "Natural Spring Water",
+    "price": 180,
+    "image": "https://example.com/images/evian750.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Nestle Pure Life",
+    "capacityMl": 1500,
+    "type": "Purified",
+    "price": 60,
+    "image": "https://example.com/images/nestle1500.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Aqua",
+    "capacityMl": 330,
+    "type": "Drinking Water",
+    "price": 18,
+    "image": "https://example.com/images/aqua330.jpg"
+  }
+]
